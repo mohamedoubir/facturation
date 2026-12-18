@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nouveau Devis</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div id="container">
+        <div id="container_information">
+
+            <div id="header">
+                <h1>Nouveau Devis</h1>
+                <p>créez et prévisualisez votre document de factoration</p>
+            </div>
+
+            <div id="information_doc">
+                <h2>Information du document</h2>
+                <div id="div_i_d">
+                    <div>
+                        <label for="devi">Numéro de Devis</label>
+                        <input type="text" value="DEVIS-2024-001" id="devi" readonly>
+                    </div>
+                    <div>
+                        <label for="date">Date d'émission</label>
+                        <input type="date" id="date">
+                    </div>
+                </div>
+            </div>
+
+            <div id="information_client">
+                <h2>Information Client</h2>
+                <div>
+                    <label for="nom">Nom de Client/entreprise</label>
+                    <input type="text" placeholder="nom de Client" id="nom">
+                </div>
+                <div>
+                    <label for="Adresse">Adresse</label>
+                    <input type="text" placeholder="Adresse" id="Adresse">
+                </div>
+                <div class="double-input">
+                    <div>
+                        <label for="email">Email</label>
+                        <input type="email" placeholder="email" id="email">
+                    </div>
+                    <div>
+                        <label for="phone">Téléphone</label>
+                        <input type="tel" placeholder="phone" id="phone">
+                    </div>
+                </div>
+            </div>
+
+            <div id="ligne_factoration">
+                <div class="header-lignes">
+                    <h2>Ligne de Factoration</h2>
+                    <button id="button" type="button">Ajouter une ligne</button>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>DESCRIPTION</th>
+                            <th>QTE</th>
+                            <th>PRIX UNITAIRE</th>
+
+                        </tr>
+                    </thead>
+                    <tbody id="tbodyLeft">
+                        <!-- js ghadi yzid hna -->
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="output">
+                <div>
+                    <label for="tva">Taux de TVA</label>
+                    <select name="tva" id="tva">
+                        <option value="20">20% (standard)</option>
+                        <option value="15">15%</option>
+                        <option value="10">10%</option>
+                    </select>
+                </div>
+                <div>
+                    <table class="totals">
+                        <tr>
+                            <td>Total HT</td>
+                            <td id="totalHT">0.00</td>
+                        </tr>
+                        <tr>
+                            <td id="labelTVA">TVA (20%)</td>
+                            <td id="totalTVA">0.00</td>
+                        </tr>
+                        <tr>
+                            <th>TOTAL TTC</th>
+                            <th id="totalTTC">0.00</th>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div id="container_pdf">
+            <button type="button" id="btnPrint" >Imprimer le devis</button>
+
+            <div id="headerpdf">
+                <div>
+                    <h2>EduSuite PRO</h2>
+                    <p>45 Boulevard de l'éducation <br> 75000 Paris, France <br> SIRET : 123 456 7 0012</p>
+                </div>
+                <div class="devis-info">
+                    <h1 style="color: rgb(65, 124, 202);">DEVIS</h1>
+                    <h3 id="deviPdf">DEVIS-2024-001</h3>
+                    <p>DATE : <span id="datepdf">jj/mm/aaaa</span></p>
+                </div>
+            </div>
+            <hr>
+            <div id="facture_a">
+                <h1 style="width: fit-content; border-bottom: 1px solid;">FACTURÉ À</h1>
+                <h3>NOM :<span id="nompdf"></span></h3>
+                <h5>ADRESSE : <span id="Adressepdf"></span></h5>
+                <h5>EMAIL :<span id="emailpdf"></span></h5>
+                <h5>PHONE :<span id="phonepdf"></span></h5>
+            </div>
+            <div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>DESCRIPTION</th>
+                            <th>QTE</th>
+                            <th>PRIX UNITAIRE</th>
+                            <th>TOTAL LIGNE</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbodyRight">
+                        <!-- js ghadi yzid hna -->
+                    </tbody>
+                </table>
+            </div>
+            <div>
+                <table class="totals">
+                    <tr>
+                        <td>Total HT</td>
+                        <td id="previewTotalHT">0.00</td>
+                    </tr>
+                    <tr>
+                        <td id="previewLabelTVA">TVA (20%)</td>
+                        <td id="previewTotalTVA">0.00</td>
+                    </tr>
+                    <tr>
+                        <th>TOTAL TTC</th>
+                        <th id="previewTotalTTC">0.00</th>
+                    </tr>
+                </table>
+            </div>
+            <div class="footer-note">
+                <p>ce devis est valable pour une durée de 30 jours à compter de sa date d'émission.<br>condition de
+                    paiement : 30% à la commande, solde à la livraison.</p>
+            </div>
+        </div>
+    </div>
+    <script src="../JS/script.js"></script>
+</body>
+
+</html>

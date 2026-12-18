@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    background-color: rgb(238, 232, 232);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+p,
+span,
+label {
+    color: rgb(109, 106, 106);
+}
+
+h2,
+h1 {
+    color: rgb(0, 12, 68);
+
+}
+
+input {
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    padding: 3px 0 3px 5px;
+}
+
+#container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#container_information {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px;
+}
+
+#information_doc,
+#information_client {
+    background-color: rgb(196, 205, 212);
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5PX;
+    justify-content: center;
+
+}
+
+#ligne_factoration {
+    background-color: rgb(196, 205, 212);
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5PX;
+    justify-content: center;
+}
+
+#ligne_factoration div {
+    display: flex;
+    justify-content: space-between;
+}
+
+table {
+    width: 100%;
+    text-align: center;
+
+}
+
+#ouput {
+    background-color: rgb(196, 205, 212);
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 5PX;
+    justify-content: space-between;
+}
+
+#ouput div {
+    width: 100%;
+}
+
+#container_pdf {
+    width: 100%;
+    background-color: rgb(224, 228, 231);
+    margin: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20PX;
+    justify-content: center;
+    padding: 10px;
+
+}
+
+#headerpdf {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+#btnPrint {
+    width: 50%;
+    border: none;
+    background-color: rgb(151, 170, 184);
+    color: white;
+    padding: 4px 0 4px 0;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+#btnPrint:hover {
+    letter-spacing: 2px;
+    word-spacing: 2px;
+}
+
+
+
+
+@media print {
+
+    body,
+    body * {
+        visibility: hidden;
+    }
+
+
+
+    #container_pdf,
+    #container_pdf * {
+        visibility: visible;
+    }
+
+    #container_pdf {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+}
