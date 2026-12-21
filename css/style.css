@@ -154,3 +154,155 @@ table {
         display: none !important;
     }
 }
+
+
+/* ============================= */
+/* RESPONSIVE DESIGN */
+/* ============================= */
+
+/* TABLET */
+@media screen and (max-width: 1024px) {
+
+    #container {
+        width: 95%;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    #container_information,
+    #container_pdf {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+
+/* MOBILE */
+@media screen and (max-width: 768px) {
+
+    body {
+        margin: 0;
+        padding: 10px;
+    }
+
+    #container {
+        width: 100%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #container_information,
+    #container_pdf {
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    #header h1 {
+        font-size: 24px;
+    }
+
+    #header p {
+        font-size: 13px;
+    }
+
+    #div_i_d,
+    .double-input {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    #div_i_d>div,
+    .double-input>div {
+        width: 100%;
+    }
+
+    input,
+    select {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .header-lignes {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    #button {
+        width: 100%;
+    }
+
+    table {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    th,
+    td {
+        padding: 8px 5px;
+    }
+
+    #output {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #headerpdf {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #headerpdf h2 {
+        font-size: 20px;
+    }
+
+    .devis-info {
+        text-align: left;
+    }
+
+    #btnPrint {
+        width: 100%;
+    }
+
+    .footer-note {
+        font-size: 12px;
+    }
+
+}
+
+/* SMALL MOBILE */
+@media screen and (max-width: 480px) {
+
+    #container_information,
+    #container_pdf {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 21px;
+    }
+
+    h2 {
+        font-size: 17px;
+    }
+
+    table {
+        font-size: 10px;
+    }
+
+    th,
+    td {
+        padding: 6px 3px;
+    }
+
+    input,
+    select {
+        font-size: 14px;
+    }
+
+    #output {
+        gap: 15px;
+    }
+
+}
